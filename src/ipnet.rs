@@ -1967,4 +1967,14 @@ mod tests {
     fn ipv6net_new_assert_panics() {
         let _ = Ipv6Net::new_assert(Ipv6Addr::new(0, 0, 0, 0, 0, 0, 0, 0), 129);
     }
+
+    #[test]
+    fn ipv4net_new_prefix_len_error() {
+        assert_eq!(Ipv4Net::new(Ipv4Addr::new(0, 0, 0, 0), 33), Err(PrefixLenError));
+    }
+
+    #[test]
+    fn ipv6net_new_prefix_len_error() {
+        assert_eq!(Ipv6Net::new(Ipv6Addr::new(0, 0, 0, 0, 0, 0, 0, 0), 129), Err(PrefixLenError));
+    }
 }
