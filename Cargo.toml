@@ -33,6 +33,7 @@ heapless = { version = "0", optional = true }
 [dev-dependencies]
 jsonschema = { version = "0.33", default-features = false }
 serde_json = "1"
+allocation-counter = "0.8"
 serde_test = "1"
 
 [badges]
