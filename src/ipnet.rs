@@ -729,7 +729,7 @@ impl Ipv4Net {
     }
 
     fn netmask_u32(&self) -> u32 {
-        u32::max_value().checked_shl(32 - self.prefix_len as u32).unwrap_or(0)
+        u32::MAX.checked_shl(32 - self.prefix_len as u32).unwrap_or(0)
     }
 
     /// Returns the host mask.
@@ -748,7 +748,7 @@ impl Ipv4Net {
     }
 
     fn hostmask_u32(&self) -> u32 {
-        u32::max_value().checked_shr(self.prefix_len as u32).unwrap_or(0)
+        u32::MAX.checked_shr(self.prefix_len as u32).unwrap_or(0)
     }
 
     /// Returns the network address.
@@ -1127,7 +1127,7 @@ impl Ipv6Net {
     }
 
     fn netmask_u128(&self) -> u128 {
-        u128::max_value().checked_shl((128 - self.prefix_len) as u32).unwrap_or(u128::min_value())
+        u128::MAX.checked_shl((128 - self.prefix_len) as u32).unwrap_or(u128::MIN)
     }
 
     /// Returns the host mask.
@@ -1146,7 +1146,7 @@ impl Ipv6Net {
     }
 
     fn hostmask_u128(&self) -> u128 {
-        u128::max_value().checked_shr(self.prefix_len as u32).unwrap_or(u128::min_value())
+        u128::MAX.checked_shr(self.prefix_len as u32).unwrap_or(u128::MIN)
     }
 
     /// Returns the network address.
