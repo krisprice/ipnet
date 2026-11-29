@@ -1,4 +1,3 @@
-#![doc(html_root_url = "https://docs.rs/ipnet/2.12.3")]
 //! Types for IPv4 and IPv6 network addresses.
 //!
 //! This module provides types and useful methods for working with IPv4
