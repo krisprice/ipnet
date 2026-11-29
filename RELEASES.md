@@ -1,5 +1,9 @@
 # Releases
 
+## Version 2.12.4
+
+* Update jsonschema to 0.63 - #80
+
 ## Version 2.12.3
 
 * Keep IPv4 and IPv6 JSON schema alternatives disjoint - #75
