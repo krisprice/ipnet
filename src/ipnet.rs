@@ -541,7 +541,7 @@ impl IpNet {
     /// ]);
     /// ```
     #[cfg(feature = "alloc")]
-    pub fn aggregate(networks: &Vec<IpNet>) -> Vec<IpNet> {
+    pub fn aggregate(networks: &[IpNet]) -> Vec<IpNet> {
         // It's 2.5x faster to split the input up and run them using the
         // specific IPv4 and IPV6 implementations. merge_intervals() and
         // the comparisons are much faster running over integers.
@@ -944,7 +944,7 @@ impl Ipv4Net {
     ///     "10.0.2.0/24".parse().unwrap(),
     /// ]);
     #[cfg(feature = "alloc")]
-    pub fn aggregate(networks: &Vec<Ipv4Net>) -> Vec<Ipv4Net> {
+    pub fn aggregate(networks: &[Ipv4Net]) -> Vec<Ipv4Net> {
         if networks.is_empty() {
             return Vec::new();
         }
@@ -1331,7 +1331,7 @@ impl Ipv6Net {
     /// ]);
     /// ```
     #[cfg(feature = "alloc")]
-    pub fn aggregate(networks: &Vec<Ipv6Net>) -> Vec<Ipv6Net> {
+    pub fn aggregate(networks: &[Ipv6Net]) -> Vec<Ipv6Net> {
         if networks.is_empty() {
             return Vec::new();
         }
