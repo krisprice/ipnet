@@ -4,7 +4,7 @@
 //! is private. It is copied and extended here with methods for parsing
 //! IP network addresses.
 
-use alloc::str::FromStr;
+use core::str::FromStr;
 use core::fmt;
 #[cfg(not(feature = "std"))]
 use core::error::Error;

@@ -743,7 +743,8 @@ impl FusedIterator for Ipv6AddrRange {}
 
 #[cfg(test)]
 mod tests {
-    use alloc::vec::Vec;
+    use std::vec::Vec;
+    use std::vec;
     use core::str::FromStr;
     #[cfg(not(feature = "std"))]
     use core::net::{IpAddr, Ipv4Addr, Ipv6Addr};
