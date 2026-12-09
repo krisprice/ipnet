@@ -4,10 +4,10 @@ The module also provides the `IpSubnets`, `Ipv4Subnets`, and `Ipv6Subnets` types
 
 The module only uses stable features so it is guaranteed to compile using the stable toolchain. Tests aim for thorough coverage and can be found in both the test modules and doctests. Please file an [issue on GitHub] if you have any problems, requests, or suggested improvements.
 
-Read the [documentation] for the full details. And find it on [Crates.io].
+Read the [documentation] for the full details. And find it on [crates.io].
 
-[documentation]: https://docs.rs/ipnet/
-[Crates.io]: https://crates.io/crates/ipnet
+[documentation]: https://docs.rs/ipnet
+[crates.io]: https://crates.io/crates/ipnet
 [issue on GitHub]: https://github.com/krisprice/ipnet/issues
 
 ## Release 2.0 requirements
@@ -188,4 +188,4 @@ fn main() {
 
 Copyright (c) 2017, Juniper Networks, Inc. All rights reserved.
 
-This code is licensed to you under either the MIT License or Apache License, Version 2.0 at your choice (the "License"). You may not use this code except in compliance with the License. This code is not an official Juniper product. You can obtain a copy of the License at: https://opensource.org/licenses/MIT or http://www.apache.org/licenses/LICENSE-2.0
+This code is licensed to you under either the MIT License or Apache License, Version 2.0 at your choice (the "License"). You may not use this code except in compliance with the License. This code is not an official Juniper product. You can obtain a copy of the License at: https://opensource.org/license/mit or https://www.apache.org/licenses/LICENSE-2.0
